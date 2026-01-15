@@ -1,0 +1,56 @@
+{
+  "name": "xaia",
+  "version": "1.2.067",
+  "description": "XAIA v1.2(ver.067) - Advanced AI Coding Agent with Enhanced Intelligence",
+  "main": "dist/index.js",
+  "bin": {
+    "xaia": "dist/index.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "dev": "ts-node src/index.ts",
+    "lint": "eslint src/**/*.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "keywords": [
+    "ai",
+    "coding-agent",
+    "terminal",
+    "cli",
+    "intelligent",
+    "automation"
+  ],
+  "author": "xxccdl",
+  "license": "MIT",
+  "dependencies": {
+    "blessed": "^0.1.81",
+    "chalk": "^4.1.2",
+    "cheerio": "^1.0.0-rc.12",
+    "cli-highlight": "^2.1.11",
+    "commander": "^11.1.0",
+    "dotenv": "^16.3.1",
+    "execa": "^5.1.1",
+    "fast-glob": "^3.3.3",
+    "figlet": "^1.7.0",
+    "fuzzysort": "^3.1.0",
+    "gpt-tokenizer": "^3.4.0",
+    "openai": "^4.24.0",
+    "ora": "^5.4.1",
+    "playwright": "^1.40.0",
+    "simple-git": "^3.30.0",
+    "uuid": "^9.0.1",
+    "yaml": "^2.3.4"
+  },
+  "devDependencies": {
+    "@types/blessed": "^0.1.27",
+    "@types/figlet": "^1.5.8",
+    "@types/node": "^20.10.0",
+    "@types/uuid": "^9.0.7",
+    "typescript": "^5.3.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "types": "./dist/index.d.ts"
+}
